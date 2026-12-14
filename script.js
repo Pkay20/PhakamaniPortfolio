@@ -145,7 +145,7 @@ statusEl.textContent = "Please fill in all fields correctly.";
 statusEl.className = "fail";
 return;
 }
-const subject = encodeURIComponent("Portfolio enquiry from " + nameEl.value.trim());
+const subject = encodeURIComponent("Portfolio enquiry");
 const body = encodeURIComponent(
 msgEl.value.trim() + "\n\n" + nameEl.value.trim() + "\n" + emailEl.value.trim()
 );
